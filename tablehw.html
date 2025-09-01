@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homework</title>
+    <style>
+        #week_table {
+            width: 50%;
+            border-color:crimson;
+            background-color:darkgrey;
+            margin: auto;
+            border-collapse: collapse;
+        }
+
+        #hd_2 {
+            text-align: center;
+            color: red;
+
+        }
+
+        .weeks {
+            text-align: center;
+        }
+
+        .wtd {
+            text-align: center;
+            background-color: lightblue;
+        }
+
+        .python {
+            text-align: center;
+            background-color:rgb(246, 115, 92);
+        }
+
+        .linux {
+            text-align: center;
+            background-color:lightgreen;
+        }
+
+
+    </style>
+</head>
+<body>
+    <h2 id="hd_2"><i>Time Table</i></h2>
+    <div>
+        <table border="2" id="week_table">
+        <tr>
+            <th>Days/Time</th>
+            <th>08:00 - 10:00</th>
+            <th>10:00 - 12:00</th>
+            <th>13:00 - 15:00</th>
+            <th>15:00 - 17:00</th>
+        </tr>
+    </div>
+
+    <div>
+        <tr>
+            <td class="weeks"><b>Monday</b></td>
+            <td class="wtd">WTD</td>
+            <td rowspan="6" style="text-align: center; background-color:rgb(236, 236, 143);">Active Directory</td>
+            <td class="python" colspan="2" rowspan="2">Python</td>
+            </tr>
+    </div>
+
+    <div>
+        <tr>
+            <td class="weeks"><b>Tuesday</b></td>
+            <td class="linux">Linux</td>
+        </tr>
+    </div>
+
+    <div>
+        <tr>
+            <td class="weeks"><b>Wednesday</b></td>
+            <td class="python">Python</td>
+            <td class="wtd">WTD</td>
+            <td class="linux">Linux</td>
+        </tr>
+    </div>
+
+    <div>
+        <tr>
+            <td class="weeks"><b>Thursday</b></td>
+            <td class="wtd" rowspan="2">WTD</td>
+            <td class="linux" colspan="2">Linux</td>    
+        </tr>
+    </div>
+
+    <div>
+        <tr>
+            <td class="weeks"><b>Friday</b></td>
+            <td class="wtd">WTD</td>
+            <td class="linux">Linux</td>
+        </tr>
+    </div>
+        </table>
+    
+    
+</body>
+</html>
