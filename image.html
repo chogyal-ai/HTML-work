@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image</title>
+    <style>
+        body {
+            background-image:url('/class.jpg');
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+
+        #p1 {
+            color:white;
+            background-image: url(/pbg.png);
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        img {
+            height: 200px;
+            width: 200px;
+            border: 1px groove black;
+            border-radius:20px; 
+        }
+
+        #floating_image{
+            height: 100px;
+            width: 100px;
+            border-radius: 20px;
+        }
+
+    </style>
+</head>
+<body>
+    <a href="table.html"><img src="/me.jpeg" alt="my photo"></a>
+
+    <p id="p1">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nobis veniam quibusdam architecto accusantium earum facilis ullam sed debitis excepturi ipsam cupiditate aperiam doloremque, amet harum officia a saepe, non rem.
+        <img id=floating_image src="/me.jpeg" alt="float">
+    </p>
+</body>
+</html>
