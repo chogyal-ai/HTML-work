@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML table</title>
+    <style>
+        #student_table{
+            width:100%;
+            height: 200px;
+        }
+
+        #student_table {
+      border-collapse: collapse;
+      text-align: center;
+    }
+
+    #spanning_table {
+        border: 1px solid black;
+        width:40% ;
+        height: 100px;
+        border-collapse: collapse;
+        text-align: center;
+    }
+
+
+    </style>
+</head>
+<body>
+    <h2 style="text-align: center; text-indent: 1px;">Time Table</h2>
+   <table border="2" id="student_table">
+    <tr>
+        <th>Students_id</th>
+        <th>Name</th>
+        <th>Phone_number</th>
+    </tr>
+    <tr>
+        <td>111</td>
+        <td>Chogyal</td>
+        <td>17923144</td>
+    </tr>
+    <tr>
+        <td>112</td>
+        <td>Sonam</td>
+        <td>17866934</td>
+    </tr>
+    <td>113</td>
+    <td>Dorji</td>
+    <td>17246393</td>
+
+   </table>
+   <br>
+
+   <div>
+    <table border="1" id="spanning_table">
+
+    <tr>
+        <td>A</td>
+        <td colspan="2">B</td>
+        
+    </tr>
+
+    <tr>
+        <td rowspan="2">C</td>
+        <td>D</td>
+        <td>E</td>
+    </tr>
+
+    <tr>
+        <td>F</td>
+        <td>G</td>
+    </tr>
+
+   </table>
+    
+   </div>
+
+
+</body>
+</html>
